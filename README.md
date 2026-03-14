@@ -1,7 +1,18 @@
 # Product Management System
 
-A simple CRUD application built with PHP and MySQL.
+A CRUD application built with PHP and MySQL. 
 
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Create/Edit Product
+![Create Page](screenshots/create.png)
+![Edit Page](screenshots/edit.png)
+
+### Mobile Version 
+![Mobile Version](screenshots/mobile.png)
+
+---
 ### Key Features:
 - **Full CRUD:** Create, Read, Update, and Delete products.
 - **Image Upload:** Support for product images with automatic file cleanup on delete/update.
